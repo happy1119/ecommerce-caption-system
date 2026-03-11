@@ -1,0 +1,6 @@
+# 示例内容（根据你的项目调整）
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+streamlit>=1.28.0
+pillow>=9.0.0
